@@ -12,3 +12,5 @@ Then in your pipeline startup script (NOT in the uploader script):
 
     export PATH=/home/ubuntu/unsafe_openssl/bin:$PATH
     export LD_LIBRARY_PATH=/home/ubuntu/unsafe_openssl/lib
+
+If you don't do this, you may find that if a site has weak cryptography, wpull will spew "Operation not permitted" errors into the logs and fail to grab things.
